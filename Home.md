@@ -31,7 +31,7 @@ PhrozenOrca is a powerful open source slicer for FFF (FDM) 3D Printers. This wik
 - [Auxiliary fan handling](Auxiliary-fan)
 - [Chamber temperature control](chamber-temperature)
 - [Adaptive Bed Mesh](adaptive-bed-mesh)
-- [Using different bed types in Orca](bed-types)
+- [Using different bed types in PhrozenOrca](bed-types)
 
 ## Material Settings
 
@@ -132,7 +132,7 @@ PhrozenOrca is a powerful open source slicer for FFF (FDM) 3D Printers. This wik
 
 ## Calibrations
 
-![tab_calibration_active](https://github.com/phrozen3d/PhrozenOrca/blob/release/resources/images/tab_calibration_active.svg?raw=true) The [Calibration Guide](Calibration) outlines Orca’s key calibration tests and their suggested order of execution.
+![tab_calibration_active](https://github.com/phrozen3d/PhrozenOrca/blob/release/resources/images/tab_calibration_active.svg?raw=true) The [Calibration Guide](Calibration) outlines PhrozenOrca’s key calibration tests and their suggested order of execution.
 
 - [Temperature](temp-calib)
 - [Flow Rate](flow-rate-calib)
@@ -150,7 +150,7 @@ PhrozenOrca is a powerful open source slicer for FFF (FDM) 3D Printers. This wik
 
 ![im_code](https://github.com/phrozen3d/PhrozenOrca/blob/release/resources/images/im_code.svg?raw=true) This is a documentation from someone exploring the code and is by no means complete or even completely accurate. Please edit the parts you might find inaccurate. This is probably going to be helpful nonetheless.
 
-- [How to build OrcaSlicer](How-to-build)
+- [How to build PhrozenOrca](How-to-build)
 - [Localization and translation guide](Localization_guide)
 - [How to create profiles](How-to-create-profiles)
 - [How to contribute to the wiki](How-to-wiki)
