@@ -2,7 +2,7 @@
 
 Acceleration in 3D printing is usually set on the printer's firmware settings.  
 This setting will try to override the acceleration when [normal printing acceleration](#normal-printing) value is different than 0.  
-Orca will limit the acceleration to not exceed the acceleration set in the Printer's Motion Ability settings.
+PhrozenOrca will limit the acceleration to not exceed the acceleration set in the Printer's Motion Ability settings.
 
 - [Normal printing](#normal-printing)
 - [Outer wall](#outer-wall)

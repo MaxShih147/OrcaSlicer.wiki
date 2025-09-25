@@ -13,7 +13,7 @@
 - **Print Speed**: Higher jerk reduces deceleration at direction changes, increasing overall speed
 - **Surface Quality**: Lower jerk minimizes vibrations and ringing, especially important for outer walls
 
-This setting overrides firmware jerk values when different motion types need specific settings. Orca limits jerk to not exceed the Printer's Motion Ability settings.
+This setting overrides firmware jerk values when different motion types need specific settings. PhrozenOrca limits jerk to not exceed the Printer's Motion Ability settings.
 
 > [!TIP]
 > Jerk can work in conjunction with [Pressure Advance](pressure-advance-calib), [Adaptive Pressure Advance](adaptive-pressure-advance-calib), and [Input Shaping](input-shaping-calib) to optimize print quality and speed.
