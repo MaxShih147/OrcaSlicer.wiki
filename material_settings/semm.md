@@ -1,9 +1,10 @@
-# Single Extruder Multimaterial Printing in OrcaSlicer
+# Single Extruder Multimaterial Printing in PhrozenOrca
 
 ## Introduction
 
-In this guide, we will explain the parameters for single extruder multimaterial printing in OrcaSlicer. The whole process and parameters are same as PrusaSlicer as OrcaSlicer is based on PrusaSlicer.
-OrcaSlicer has some additional features and minor differences though. We will explain them in this guide.
+In this guide, we will explain the parameters for single extruder multimaterial printing in PhrozenOrca.
+The overall process and parameters are the same as in OrcaSlicer, which itself is based on PrusaSlicer.
+Since OrcaSlicer introduced additional features beyond PrusaSlicer, PhrozenOrca also includes these features, and we will explain them in this guide.
 
 ## Prime tower
 
