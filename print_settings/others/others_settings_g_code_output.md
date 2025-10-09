@@ -46,7 +46,8 @@ For example:
 {input_filename_base}_{filament_type[initial_tool]}_{print_time}.gcode
 ```
 
-Can be used to generate filenames like `OrcaCube_PLA_1h15m.gcode`.
-
+Can be used to generate filenames like `PhrozenOrcaCube_PLA_1h15m.gcode`.
+<!--
 > [!TIP]
 > Check [Built in placeholders variables](built-in-placeholders-variables) for available tokens and their meanings.
+-->
