@@ -139,12 +139,12 @@ PhrozenOrca is a powerful open source slicer for FFF (FDM) 3D Printers. This wik
 - [Pressure Advance](pressure-advance-calib)
   - [Adaptive Pressure Advance Guide](adaptive-pressure-advance-calib)
 - [Retraction](retraction-calib)
-- [Tolerance](tolerance-calib)
-- Advanced:
-  - [Volumetric Speed](volumetric-speed-calib)
+- [Volumetric Speed](volumetric-speed-calib)
+- [VFA](vfa-calib)
+<!-- - [Tolerance](tolerance-calib) -->
+<!-- - Advanced:
   - [Cornering (Jerk & Junction Deviation)](cornering-calib)
-  - [Input Shaping](input-shaping-calib)
-  - [VFA](vfa-calib)
+  - [Input Shaping](input-shaping-calib)  -->
 
 ## Developer Section
 
